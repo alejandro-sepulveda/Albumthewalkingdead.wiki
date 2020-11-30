@@ -1,1 +1,1 @@
-Welcome to the Albumthewalkingdead wiki!
+![](https://ibb.co/6npmvF5)
